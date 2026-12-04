@@ -89,5 +89,11 @@
   "lint-staged": {
     "*.js": "npx eslint --cache --fix",
     "*.{js,css,md}": "npx prettier --write"
+  },
+  "overrides": {
+    "ws": ">=8.23.1"
+  },
+  "resolutions": {
+    "ws": ">=8.23.1"
   }
 }
