@@ -2,8 +2,14 @@
   "name": "highcharts-export-server",
   "author": "Highsoft AS <support@highcharts.com> (http://www.highcharts.com/about)",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "type": "module",
-  "version": "6.0.0",
+  "version": "6.0.0-lineaje-01",
   "main": "./dist/index.esm.js",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
@@ -24,8 +30,8 @@
     "public"
   ],
   "repository": {
-    "url": "https://github.com/highcharts/node-export-server",
-    "type": "git"
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/highcharts-node-export-server"
   },
   "bin": {
     "highcharts-export-server": "./bin/cli.js"
